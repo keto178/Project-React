@@ -17,7 +17,11 @@ export default function Navpar() {
                 <img src={search_icon} alt="Search Icon" className="search-icon" /> 
                 <Link to="/cart"><img  src={basket_icon} alt="Basket Icon" className="basket-icon" /></Link>
             </div>
-            <button className="login-button">Login</button>
+            <div>
+                <Link to="/Login"><button className="sign-in-button">sign-in</button></Link>
+                <Link to="/SignUp"><button className="sign-up-button">sign-up</button></Link>
+            </div>
+            
     </div>
     
 

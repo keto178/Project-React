@@ -19,8 +19,13 @@ ul{
     padding: 10px 20px;
     background-color: #007bff;
     color: white;
-    border: none;
-    border-radius: 5px;
+    border: solid 1px black;
+    margin: 10px;
+    border-radius: 15px;
     cursor: pointer;                                    
+}
+.contenar_navpar button:hover{
+    background-color: #0056b3;
+    additionaly: solid 2px black;
 }
 

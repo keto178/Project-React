@@ -25,8 +25,8 @@ export default function Cartitem() {
                 <h3>{item.price}$</h3>
             </div>
             <button onClick={()=>{
-                const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
-                const updatedCartItems = cartItems.filter(cartItem => cartItem.id !== item.id);
+                const currentCartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+                const updatedCartItems = currentCartItems.filter(cartItem => cartItem.id !== item.id);
                 localStorage.setItem('cartItems', JSON.stringify(updatedCartItems));
                 setCartItems(updatedCartItems);
             }}>Remove</button>
