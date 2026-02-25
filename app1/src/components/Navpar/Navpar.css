@@ -1,0 +1,26 @@
+.contenar_navpar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f8f8;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    font-size: 25px;
+}
+.contenar_navpar_icons{
+    display: flex;
+    gap: 50px;
+}
+.contenar_navpar button{
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;                                    
+}
+

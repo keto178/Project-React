@@ -1,0 +1,76 @@
+.cartitem{
+    background-color: rgb(165, 163, 163);
+    border: solid 1px black;
+    border-radius: 15px
+}
+.cartitem h1{
+    width: 80%;
+    margin: auto;
+}
+
+.cartitem-container{
+    font-size: 15px;
+    background-color: rgb(255, 255, 255);
+    width: 80%;
+    height: 200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    margin-top: 15px;
+    margin-top: 15px;
+    border-radius: 20px;
+    overflow: hidden;
+
+
+}
+.cartitem-container img{
+    width: 100px;
+    padding: 10px 15px;
+    border: solid 1px black ;
+    border-radius: 15px;
+    background-color: rgb(165, 163, 163);
+}
+.cartitem-details{
+    padding: 15px;
+    display: flex;    flex-direction: column;
+}
+.cartitem-container button{
+    width: 100px;
+    padding: 10px;
+    background-color: rgb(89, 88, 88);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.cartitem-container button:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(89, 88, 88);
+    border: solid 2px black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.cartitem-total{
+    width: 80%;
+    margin: auto;
+    margin-top: 15px;
+    padding: 15px;
+
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    border: solid 1px black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cartitem-total button{
+    width: 100px;
+    padding: 10px;
+    background-color: rgb(89, 88, 88);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}   
